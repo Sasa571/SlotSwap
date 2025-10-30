@@ -1,0 +1,33 @@
+name: SlotSwap
+version: '1.0.0'
+main: me.shaasha.slotSwap.SlotSwap
+api-version: '1.20'
+
+commands:
+  swap:
+    description: "Swaps inventory slots in between players"
+    usage: "/swap"
+    aliases: [ ]
+    permission: slotswap.command.swap
+    permission-message: "You do not have permission to use this command"
+
+  startslotswap:
+    description: "Starts SlotSwap"
+    usage: "/startslotswap [minTime] [maxTime]"
+    aliases: [ start, startss ]
+    permission: slotswap.command.startslotswap
+    permission-message: "You do not have permission to use this command"
+
+  stopslotswap:
+    description: "Stops SlotSwap"
+    usage: "/stopslotswap"
+    aliases: [ stopss ]
+    permission: slotswap.command.stopslotswap
+    permission-message: "You do not have permission to use this command"
+
+  configslotswap:
+    description: "Config of SlotSwap"
+    usage: "/configslotswap [config_name] [value]"
+    aliases: [ config, configss ]
+    permission: slotswap.command.configslotswap
+    permission-message: "You do not have permission to use this command"
